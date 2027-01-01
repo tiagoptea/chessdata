@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python games_raw_json.py
- #     - run: python games_bronze.py
+      - run: python games_bronze.py
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
