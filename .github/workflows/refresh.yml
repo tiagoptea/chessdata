@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python fetch_games.py
+      - run: python transform_games.py
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
