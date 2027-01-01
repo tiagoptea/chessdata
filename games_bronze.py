@@ -29,9 +29,7 @@ def main():
     # Not every game has every field, so collect the columns from all rows.
     columns = list(dict.fromkeys(key for row in rows for key in row))
 
-    tables = Path("data/tables")
-    tables.mkdir(parents=True, exist_ok=True)
-    with open(tables / "raw_games.csv", "w", newline="", encoding="utf-8") as f:
+    with open("data/games_bronze.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=columns)
         writer.writeheader()
         writer.writerows(rows)
